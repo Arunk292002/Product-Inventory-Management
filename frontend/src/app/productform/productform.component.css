@@ -1,0 +1,77 @@
+body{
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+form {
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 24px 28px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+input {
+    width: 90%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+input.ng-invalid.ng-touched {
+    border-color: #ef4444;
+}
+
+button {
+    padding: 12px 18px;
+    margin-right: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+button:first-of-type {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: #ffffff;
+}
+
+button:first-of-type:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.35);
+}
+
+button:last-of-type {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+button:last-of-type:hover {
+    background: #d1d5db;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

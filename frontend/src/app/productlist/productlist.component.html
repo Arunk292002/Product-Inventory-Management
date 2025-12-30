@@ -1,0 +1,27 @@
+<h1 *ngIf="products.length>0">Product Table</h1>
+<div class="filter" *ngIf="products.length>0">
+<label>Filter By Category </label>
+<select [(ngModel)]="selectedCategory" (ngModelChange)="filterByCategory()">
+    <option value="All">All</option>
+    <option *ngFor="let cte of getCategories()" [value]="cte">{{cte}}</option>
+</select>
+</div>
+<table *ngIf="products.length>0">
+    <thead>
+        <th rowspan="2">Product Code</th>
+        <th rowspan="2">Product Name</th>
+        <th rowspan="2">Category</th>
+        <th rowspan="2">Price</th>
+        <th colspan="2">Actions</th>
+    </thead>
+    <tbody>
+    <tr *ngFor="let product of filteredProducts">
+        <td>{{product.productCode}}</td>
+        <td>{{product.productName | titlecase}}</td>
+        <td>{{product.category | titlecase}}</td>
+        <td>{{product.price | currency:'INR'}}</td>
+        <td><button type="button" (click)="onEdit(product)">Edit</button></td>
+        <td><button type="button" (click)="removeProduct(product._id)">Delete</button></td>
+    </tr>
+    </tbody>
+</table>
